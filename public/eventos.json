@@ -1,6 +1,6 @@
 [
   {
-    "id": "muni-1796489066056-1",
+    "id": "muni-1796575487707-1",
     "titulo": "Ven a Celebrar Año Nuevo en Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2026-12-31",
@@ -12,7 +12,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/ven-a-celebrar-ano-nuevo-en-arica-2027"
   },
   {
-    "id": "muni-1796489066057-2",
+    "id": "muni-1796575487707-2",
     "titulo": "Centro Municipal Calle Desayuno Solidario y Cena Año Nuevo",
     "productora": "Muni Arica",
     "fecha": "2026-12-24",
@@ -24,7 +24,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/centro-municipal-calle-desayuno-solidario-y-cena-ano-nuevo"
   },
   {
-    "id": "muni-1796489066057-3",
+    "id": "muni-1796575487707-3",
     "titulo": "Navidad Joven Cine al Aire Libre",
     "productora": "Muni Arica",
     "fecha": "2026-12-18",
@@ -36,7 +36,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/navidad-joven-cine-al-aire-libre"
   },
   {
-    "id": "muni-1796489066057-4",
+    "id": "muni-1796575487708-4",
     "titulo": "Encendido Arbol de Navidad Oficina Comunal del Adulto Mayor Ocam",
     "productora": "Muni Arica",
     "fecha": "2026-12-16",
@@ -48,7 +48,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-arbol-de-navidad-oficina-comunal-del-adulto-mayor-ocam"
   },
   {
-    "id": "muni-1796489066058-5",
+    "id": "muni-1796575487708-5",
     "titulo": "Encendido del Arbol Navideno Caleta Vitor",
     "productora": "Muni Arica",
     "fecha": "2026-12-16",
@@ -60,7 +60,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-caleta-vitor"
   },
   {
-    "id": "muni-1796489066058-6",
+    "id": "muni-1796575487709-6",
     "titulo": "Encendido del Arbol Navideno Valle de Azapa Sector San Miguel",
     "productora": "Muni Arica",
     "fecha": "2026-12-15",
@@ -72,7 +72,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-valle-de-azapa-sector-san-miguel"
   },
   {
-    "id": "muni-1796489066058-7",
+    "id": "muni-1796575487709-7",
     "titulo": "Encendido del Arbol Navideno Valle de Lluta Sector Poconchile",
     "productora": "Muni Arica",
     "fecha": "2026-12-14",
@@ -84,7 +84,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-valle-de-lluta-sector-poconchile"
   },
   {
-    "id": "muni-1796489066058-8",
+    "id": "muni-1796575487709-8",
     "titulo": "Corrida Navidena por Barrios Mas Seguros Dipreseh",
     "productora": "Muni Arica",
     "fecha": "2026-12-12",
@@ -96,7 +96,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/corrida-navidena-por-barrios-mas-seguros-dipreseh"
   },
   {
-    "id": "muni-1796489066059-9",
+    "id": "muni-1796575487709-9",
     "titulo": "Encendido del Arbol de Navidad Dideco",
     "productora": "Muni Arica",
     "fecha": "2026-12-11",
@@ -108,7 +108,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-de-navidad-dideco"
   },
   {
-    "id": "muni-1796489066059-10",
+    "id": "muni-1796575487710-10",
     "titulo": "Batallas de Freestyle Festival Urbano",
     "productora": "Muni Arica",
     "fecha": "2026-12-11",
@@ -120,7 +120,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/batallas-de-freestyle-festival-urbano"
   },
   {
-    "id": "muni-1796489066059-11",
+    "id": "muni-1796575487710-11",
     "titulo": "Fiesta Navidena Programa Vinculos Solo para Usuarios del Programa",
     "productora": "Muni Arica",
     "fecha": "2026-12-10",
@@ -132,7 +132,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/fiesta-navidena-programa-vinculos-solo-para-usuarios-del-programa"
   },
   {
-    "id": "muni-1796489066059-12",
+    "id": "muni-1796575487710-12",
     "titulo": "Concurso Palabras que Transforman Imagenes que Inspiran Postulacion Online",
     "productora": "Muni Arica",
     "fecha": "2026-12-09",
@@ -144,10 +144,10 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/concurso-palabras-que-transforman-imagenes-que-inspiran-postulacion-online"
   },
   {
-    "id": "panoramas-1796489065825-1",
+    "id": "panoramas-1796575487378-1",
     "titulo": "Cerámicas del Norte Descuentos",
     "productora": "Panoramas Arica",
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "hora": "15:00",
     "lugar": "Arica, Región de Arica y Parinacota",
     "precio_desde": 5000,
