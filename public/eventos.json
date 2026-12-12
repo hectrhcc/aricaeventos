@@ -1,6 +1,6 @@
 [
   {
-    "id": "muni-1796950669292-1",
+    "id": "muni-1797037339025-1",
     "titulo": "Festival Vive Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-28",
@@ -12,7 +12,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/festival-vive-arica-2027"
   },
   {
-    "id": "muni-1796950669293-2",
+    "id": "muni-1797037339025-2",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027 1",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -24,7 +24,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027-1"
   },
   {
-    "id": "muni-1796950669293-3",
+    "id": "muni-1797037339025-3",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -36,7 +36,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027"
   },
   {
-    "id": "muni-1796950669294-4",
+    "id": "muni-1797037339025-4",
     "titulo": "Ven a Celebrar Año Nuevo en Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2026-12-31",
@@ -48,7 +48,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/ven-a-celebrar-ano-nuevo-en-arica-2027"
   },
   {
-    "id": "muni-1796950669294-5",
+    "id": "muni-1797037339026-5",
     "titulo": "Centro Municipal Calle Desayuno Solidario y Cena Año Nuevo",
     "productora": "Muni Arica",
     "fecha": "2026-12-24",
@@ -60,7 +60,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/centro-municipal-calle-desayuno-solidario-y-cena-ano-nuevo"
   },
   {
-    "id": "muni-1796950669294-6",
+    "id": "muni-1797037339026-6",
     "titulo": "Navidad Joven Cine al Aire Libre",
     "productora": "Muni Arica",
     "fecha": "2026-12-18",
@@ -72,7 +72,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/navidad-joven-cine-al-aire-libre"
   },
   {
-    "id": "muni-1796950669294-7",
+    "id": "muni-1797037339026-7",
     "titulo": "Encendido Arbol de Navidad Oficina Comunal del Adulto Mayor Ocam",
     "productora": "Muni Arica",
     "fecha": "2026-12-16",
@@ -84,7 +84,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-arbol-de-navidad-oficina-comunal-del-adulto-mayor-ocam"
   },
   {
-    "id": "muni-1796950669295-8",
+    "id": "muni-1797037339026-8",
     "titulo": "Encendido del Arbol Navideno Caleta Vitor",
     "productora": "Muni Arica",
     "fecha": "2026-12-16",
@@ -96,7 +96,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-caleta-vitor"
   },
   {
-    "id": "muni-1796950669295-9",
+    "id": "muni-1797037339027-9",
     "titulo": "Encendido del Arbol Navideno Valle de Azapa Sector San Miguel",
     "productora": "Muni Arica",
     "fecha": "2026-12-15",
@@ -108,7 +108,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-valle-de-azapa-sector-san-miguel"
   },
   {
-    "id": "muni-1796950669295-10",
+    "id": "muni-1797037339027-10",
     "titulo": "Taller de Tejido en Totora Gratuito",
     "productora": "Muni Arica",
     "fecha": "2026-12-15",
@@ -120,7 +120,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/taller-de-tejido-en-totora-gratuito"
   },
   {
-    "id": "muni-1796950669296-11",
+    "id": "muni-1797037339027-11",
     "titulo": "I Coloquio Municipal por los Derechos Humanos",
     "productora": "Muni Arica",
     "fecha": "2026-12-15",
@@ -132,7 +132,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/i-coloquio-municipal-por-los-derechos-humanos"
   },
   {
-    "id": "muni-1796950669296-12",
+    "id": "muni-1797037339027-12",
     "titulo": "Encendido del Arbol Navideno Valle de Lluta Sector Poconchile",
     "productora": "Muni Arica",
     "fecha": "2026-12-14",
@@ -144,10 +144,10 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-valle-de-lluta-sector-poconchile"
   },
   {
-    "id": "panoramas-1796950668989-1",
+    "id": "panoramas-1797037339199-1",
     "titulo": "Cerámicas del Norte Descuentos",
     "productora": "Panoramas Arica",
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "hora": "15:00",
     "lugar": "Arica, Región de Arica y Parinacota",
     "precio_desde": 5000,
