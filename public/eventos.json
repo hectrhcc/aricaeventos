@@ -1,6 +1,6 @@
 [
   {
-    "id": "muni-1797308410848-1",
+    "id": "muni-1797391366218-1",
     "titulo": "Festival Vive Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-28",
@@ -12,7 +12,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/festival-vive-arica-2027"
   },
   {
-    "id": "muni-1797308410849-2",
+    "id": "muni-1797391366218-2",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027 1",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -24,7 +24,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027-1"
   },
   {
-    "id": "muni-1797308410849-3",
+    "id": "muni-1797391366218-3",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -36,7 +36,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027"
   },
   {
-    "id": "muni-1797308410849-4",
+    "id": "muni-1797391366218-4",
     "titulo": "Ven a Celebrar Año Nuevo en Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2026-12-31",
@@ -48,7 +48,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/ven-a-celebrar-ano-nuevo-en-arica-2027"
   },
   {
-    "id": "muni-1797308410849-5",
+    "id": "muni-1797391366219-5",
     "titulo": "Centro Municipal Calle Desayuno Solidario y Cena Año Nuevo",
     "productora": "Muni Arica",
     "fecha": "2026-12-24",
@@ -60,7 +60,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/centro-municipal-calle-desayuno-solidario-y-cena-ano-nuevo"
   },
   {
-    "id": "muni-1797308410850-6",
+    "id": "muni-1797391366219-6",
     "titulo": "Carnaval Navideno de Globos Gigantes de Arica Evento Gratuito",
     "productora": "Muni Arica",
     "fecha": "2026-12-19",
@@ -72,7 +72,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/carnaval-navideno-de-globos-gigantes-de-arica-evento-gratuito"
   },
   {
-    "id": "muni-1797308410850-7",
+    "id": "muni-1797391366219-7",
     "titulo": "Navidad Joven Cine al Aire Libre",
     "productora": "Muni Arica",
     "fecha": "2026-12-18",
@@ -84,7 +84,19 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/navidad-joven-cine-al-aire-libre"
   },
   {
-    "id": "muni-1797308410850-8",
+    "id": "muni-1797391366219-8",
+    "titulo": "Encendido del Arbol Navideno Valle de Azapa Frente a Bomberos",
+    "productora": "Muni Arica",
+    "fecha": "2026-12-18",
+    "hora": "19:00",
+    "lugar": "San Miguel de Azapa",
+    "precio_desde": 0,
+    "categoria": "Cultura",
+    "imagen": "https://docs.muniarica.cl/web/actividad/344-16:28.png",
+    "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-valle-de-azapa-frente-a-bomberos"
+  },
+  {
+    "id": "muni-1797391366219-9",
     "titulo": "Día Internacional de las Personas Migrantes Jornada de Encuentro",
     "productora": "Muni Arica",
     "fecha": "2026-12-18",
@@ -96,7 +108,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/dia-internacional-de-las-personas-migrantes-jornada-de-encuentro"
   },
   {
-    "id": "muni-1797308410850-9",
+    "id": "muni-1797391366219-10",
     "titulo": "Compartiendo la Magia de Leer Navidad entre Libros",
     "productora": "Muni Arica",
     "fecha": "2026-12-17",
@@ -108,7 +120,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/compartiendo-la-magia-de-leer-navidad-entre-libros"
   },
   {
-    "id": "muni-1797308410850-10",
+    "id": "muni-1797391366220-11",
     "titulo": "Encendido Arbol de Navidad Oficina Comunal del Adulto Mayor Ocam",
     "productora": "Muni Arica",
     "fecha": "2026-12-16",
@@ -120,7 +132,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-arbol-de-navidad-oficina-comunal-del-adulto-mayor-ocam"
   },
   {
-    "id": "muni-1797308410850-11",
+    "id": "muni-1797391366220-12",
     "titulo": "Encendido del Arbol Navideno Caleta Vitor",
     "productora": "Muni Arica",
     "fecha": "2026-12-16",
@@ -132,22 +144,10 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-caleta-vitor"
   },
   {
-    "id": "muni-1797308410851-12",
-    "titulo": "Encendido del Arbol Navideno Valle de Azapa Sector San Miguel",
-    "productora": "Muni Arica",
-    "fecha": "2026-12-15",
-    "hora": "19:00",
-    "lugar": "San Miguel de Azapa",
-    "precio_desde": 0,
-    "categoria": "Cultura",
-    "imagen": "https://docs.muniarica.cl/web/actividad/344-11:08.png",
-    "url_ticket": "https://muniarica.cl/eventos/publicacion/encendido-del-arbol-navideno-valle-de-azapa-sector-san-miguel"
-  },
-  {
-    "id": "panoramas-1797308410429-1",
+    "id": "panoramas-1797391365963-1",
     "titulo": "Cerámicas del Norte Descuentos",
     "productora": "Panoramas Arica",
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "hora": "15:00",
     "lugar": "Arica, Región de Arica y Parinacota",
     "precio_desde": 5000,
