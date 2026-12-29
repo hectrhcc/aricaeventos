@@ -1,6 +1,6 @@
 [
   {
-    "id": "muni-1798482272293-1",
+    "id": "muni-1798560507432-1",
     "titulo": "Festival Vive Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-28",
@@ -12,7 +12,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/festival-vive-arica-2027"
   },
   {
-    "id": "muni-1798482272293-2",
+    "id": "muni-1798560507432-2",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027 1",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -24,7 +24,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027-1"
   },
   {
-    "id": "muni-1798482272294-3",
+    "id": "muni-1798560507432-3",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -36,7 +36,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027"
   },
   {
-    "id": "muni-1798482272294-4",
+    "id": "muni-1798560507432-4",
     "titulo": "Carnaval Fest Leo Rey en Arica",
     "productora": "Muni Arica",
     "fecha": "2027-01-09",
@@ -48,7 +48,19 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/carnaval-fest-leo-rey-en-arica"
   },
   {
-    "id": "muni-1798482272294-5",
+    "id": "muni-1798560507432-5",
+    "titulo": "Taller de Villancicos Gratuito 15 Años",
+    "productora": "Muni Arica",
+    "fecha": "2027-01-05",
+    "hora": "19:00",
+    "lugar": "Patio Crispieri",
+    "precio_desde": 0,
+    "categoria": "Taller",
+    "imagen": "https://docs.muniarica.cl/web/actividad/364-11:54.jpg",
+    "url_ticket": "https://muniarica.cl/eventos/publicacion/taller-de-villancicos-gratuito-15-anos"
+  },
+  {
+    "id": "muni-1798560507433-6",
     "titulo": "Concierto Latidos del Norte y Lanzamiento Carnaval Andino con la Fuerza del Sol",
     "productora": "Muni Arica",
     "fecha": "2027-01-05",
@@ -60,7 +72,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/concierto-latidos-del-norte-y-lanzamiento-carnaval-andino-con-la-fuerza-del-sol"
   },
   {
-    "id": "muni-1798482272294-6",
+    "id": "muni-1798560507433-7",
     "titulo": "Ven a Celebrar Año Nuevo en Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2026-12-31",
@@ -72,7 +84,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/ven-a-celebrar-ano-nuevo-en-arica-2027"
   },
   {
-    "id": "muni-1798482272295-7",
+    "id": "muni-1798560507433-8",
     "titulo": "Centro Municipal Calle Desayuno Solidario y Cena Año Nuevo",
     "productora": "Muni Arica",
     "fecha": "2026-12-24",
@@ -84,7 +96,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/centro-municipal-calle-desayuno-solidario-y-cena-ano-nuevo"
   },
   {
-    "id": "muni-1798482272295-8",
+    "id": "muni-1798560507433-9",
     "titulo": "Cuenta Cuentos Navideno",
     "productora": "Muni Arica",
     "fecha": "2026-12-21",
@@ -96,7 +108,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/cuenta-cuentos-navideno"
   },
   {
-    "id": "muni-1798482272295-9",
+    "id": "muni-1798560507433-10",
     "titulo": "Cantando Aprendo a Hablaren Carnaval Navideno de Arica",
     "productora": "Muni Arica",
     "fecha": "2026-12-19",
@@ -108,7 +120,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/cantando-aprendo-a-hablaren-carnaval-navideno-de-arica"
   },
   {
-    "id": "muni-1798482272295-10",
+    "id": "muni-1798560507433-11",
     "titulo": "Carnaval Navideno de Globos Gigantes de Arica Evento Gratuito",
     "productora": "Muni Arica",
     "fecha": "2026-12-19",
@@ -120,7 +132,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/carnaval-navideno-de-globos-gigantes-de-arica-evento-gratuito"
   },
   {
-    "id": "muni-1798482272295-11",
+    "id": "muni-1798560507433-12",
     "titulo": "Inscripcion Bus de Acercamiento Carnaval Navideno Arica 2026 Putre",
     "productora": "Muni Arica",
     "fecha": "2026-12-19",
@@ -132,19 +144,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/inscripcion-bus-de-acercamiento-carnaval-navideno-arica-2026-putre"
   },
   {
-    "id": "muni-1798482272295-12",
-    "titulo": "Navidad Joven Cine al Aire Libre",
-    "productora": "Muni Arica",
-    "fecha": "2026-12-18",
-    "hora": "19:00",
-    "lugar": "Playa Chinchorro",
-    "precio_desde": 0,
-    "categoria": "Cine",
-    "imagen": "https://docs.muniarica.cl/web/actividad/340-10:47.jpg",
-    "url_ticket": "https://muniarica.cl/eventos/publicacion/navidad-joven-cine-al-aire-libre"
-  },
-  {
-    "id": "panoramas-1798482272379-1",
+    "id": "panoramas-1798560507305-1",
     "titulo": "Cerámicas del Norte Descuentos",
     "productora": "Panoramas Arica",
     "fecha": "2026-12-30",
@@ -156,10 +156,10 @@
     "url_ticket": "https://www.panoramasarica.cl/actividad/ceramicas-del-norte-descuentos"
   },
   {
-    "id": "panoramas-1798482272721-2",
+    "id": "panoramas-1798560507556-2",
     "titulo": "Climbing Summer Fest 2027",
     "productora": "Panoramas Arica",
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "hora": "15:00",
     "lugar": "Arica, Región de Arica y Parinacota",
     "precio_desde": 20000,
