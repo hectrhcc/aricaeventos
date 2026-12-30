@@ -1,6 +1,6 @@
 [
   {
-    "id": "muni-1798560507432-1",
+    "id": "muni-1798645378365-1",
     "titulo": "Festival Vive Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-28",
@@ -12,7 +12,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/festival-vive-arica-2027"
   },
   {
-    "id": "muni-1798560507432-2",
+    "id": "muni-1798645378366-2",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027 1",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -24,7 +24,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027-1"
   },
   {
-    "id": "muni-1798560507432-3",
+    "id": "muni-1798645378366-3",
     "titulo": "Show de Cierre Carnaval Andino con la Fuerza del Sol 2027",
     "productora": "Muni Arica",
     "fecha": "2027-01-25",
@@ -36,7 +36,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/show-de-cierre-carnaval-andino-con-la-fuerza-del-sol-2027"
   },
   {
-    "id": "muni-1798560507432-4",
+    "id": "muni-1798645378366-4",
     "titulo": "Carnaval Fest Leo Rey en Arica",
     "productora": "Muni Arica",
     "fecha": "2027-01-09",
@@ -48,7 +48,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/carnaval-fest-leo-rey-en-arica"
   },
   {
-    "id": "muni-1798560507432-5",
+    "id": "muni-1798645378366-5",
     "titulo": "Taller de Villancicos Gratuito 15 Años",
     "productora": "Muni Arica",
     "fecha": "2027-01-05",
@@ -60,7 +60,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/taller-de-villancicos-gratuito-15-anos"
   },
   {
-    "id": "muni-1798560507433-6",
+    "id": "muni-1798645378366-6",
     "titulo": "Concierto Latidos del Norte y Lanzamiento Carnaval Andino con la Fuerza del Sol",
     "productora": "Muni Arica",
     "fecha": "2027-01-05",
@@ -72,7 +72,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/concierto-latidos-del-norte-y-lanzamiento-carnaval-andino-con-la-fuerza-del-sol"
   },
   {
-    "id": "muni-1798560507433-7",
+    "id": "muni-1798645378366-7",
     "titulo": "Ven a Celebrar Año Nuevo en Arica 2027",
     "productora": "Muni Arica",
     "fecha": "2026-12-31",
@@ -84,7 +84,19 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/ven-a-celebrar-ano-nuevo-en-arica-2027"
   },
   {
-    "id": "muni-1798560507433-8",
+    "id": "muni-1798645378367-8",
+    "titulo": "Programa de Exposiciones 1 Semestre 2027 Casa de la Cultura",
+    "productora": "Muni Arica",
+    "fecha": "2026-12-29",
+    "hora": "19:00",
+    "lugar": "Casa de la Cultura (Ex Aduana)",
+    "precio_desde": 0,
+    "categoria": "Cultura",
+    "imagen": "https://docs.muniarica.cl/web/actividad/365-15:32.jpg",
+    "url_ticket": "https://muniarica.cl/eventos/publicacion/programa-de-exposiciones-1-semestre-2027-casa-de-la-cultura"
+  },
+  {
+    "id": "muni-1798645378367-9",
     "titulo": "Centro Municipal Calle Desayuno Solidario y Cena Año Nuevo",
     "productora": "Muni Arica",
     "fecha": "2026-12-24",
@@ -96,7 +108,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/centro-municipal-calle-desayuno-solidario-y-cena-ano-nuevo"
   },
   {
-    "id": "muni-1798560507433-9",
+    "id": "muni-1798645378367-10",
     "titulo": "Cuenta Cuentos Navideno",
     "productora": "Muni Arica",
     "fecha": "2026-12-21",
@@ -108,7 +120,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/cuenta-cuentos-navideno"
   },
   {
-    "id": "muni-1798560507433-10",
+    "id": "muni-1798645378367-11",
     "titulo": "Cantando Aprendo a Hablaren Carnaval Navideno de Arica",
     "productora": "Muni Arica",
     "fecha": "2026-12-19",
@@ -120,7 +132,7 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/cantando-aprendo-a-hablaren-carnaval-navideno-de-arica"
   },
   {
-    "id": "muni-1798560507433-11",
+    "id": "muni-1798645378367-12",
     "titulo": "Carnaval Navideno de Globos Gigantes de Arica Evento Gratuito",
     "productora": "Muni Arica",
     "fecha": "2026-12-19",
@@ -132,23 +144,11 @@
     "url_ticket": "https://muniarica.cl/eventos/publicacion/carnaval-navideno-de-globos-gigantes-de-arica-evento-gratuito"
   },
   {
-    "id": "muni-1798560507433-12",
-    "titulo": "Inscripcion Bus de Acercamiento Carnaval Navideno Arica 2026 Putre",
-    "productora": "Muni Arica",
-    "fecha": "2026-12-19",
-    "hora": "19:00",
-    "lugar": "Arica",
-    "precio_desde": 0,
-    "categoria": "Fiestas",
-    "imagen": "https://docs.muniarica.cl/web/actividad/361-15:37.jpg",
-    "url_ticket": "https://muniarica.cl/eventos/publicacion/inscripcion-bus-de-acercamiento-carnaval-navideno-arica-2026-putre"
-  },
-  {
-    "id": "panoramas-1798560507305-1",
+    "id": "panoramas-1798645378369-1",
     "titulo": "Cerámicas del Norte Descuentos",
     "productora": "Panoramas Arica",
-    "fecha": "2026-12-30",
-    "hora": "02:59",
+    "fecha": "2026-12-31",
+    "hora": "15:00",
     "lugar": "Arica, Región de Arica y Parinacota",
     "precio_desde": 5000,
     "categoria": "Cultura",
@@ -156,10 +156,34 @@
     "url_ticket": "https://www.panoramasarica.cl/actividad/ceramicas-del-norte-descuentos"
   },
   {
-    "id": "panoramas-1798560507556-2",
+    "id": "panoramas-1798645378369-2",
+    "titulo": "Tour Tren a Estación Central",
+    "productora": "Panoramas Arica",
+    "fecha": "2027-01-16",
+    "hora": "12:00",
+    "lugar": "Arica, Región de Arica y Parinacota",
+    "precio_desde": 20990,
+    "categoria": "Cultura",
+    "imagen": "https://laravel-production-storage1-oddrmnfoicay.s3.amazonaws.com/actividades/Afiche-RRSS%20Trenes%20Arica%202027_OK-02.jpg",
+    "url_ticket": "https://www.panoramasarica.cl/actividad/tour-tren-central"
+  },
+  {
+    "id": "panoramas-1798645378369-3",
+    "titulo": "Tour Tren a Poconchile",
+    "productora": "Panoramas Arica",
+    "fecha": "2027-01-23",
+    "hora": "08:00",
+    "lugar": "Arica, Región de Arica y Parinacota",
+    "precio_desde": 9900,
+    "categoria": "Cultura",
+    "imagen": "https://laravel-production-storage1-oddrmnfoicay.s3.amazonaws.com/actividades/Afiche-RRSS%20Trenes%20Arica%202027_OK-01.jpg",
+    "url_ticket": "https://www.panoramasarica.cl/actividad/tren-turistico-a-poconchile"
+  },
+  {
+    "id": "panoramas-1798645378591-4",
     "titulo": "Climbing Summer Fest 2027",
     "productora": "Panoramas Arica",
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "hora": "15:00",
     "lugar": "Arica, Región de Arica y Parinacota",
     "precio_desde": 20000,
